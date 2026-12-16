@@ -1,0 +1,4 @@
+Licencia de Uso - GymFit Manager
+Copyright (c) 2026 Javier Gallego
+
+Se concede permiso gratuito para instalar y utilizar este software con fines educativos y de evaluación académica. El software se entrega "tal cual", sin garantías de ningún tipo.
