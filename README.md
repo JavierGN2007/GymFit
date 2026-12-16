@@ -31,3 +31,16 @@ Como el desarrollo se realiza en Windows, no se ha generado el `.deb` en este eq
 | Desinstalar | `sudo apt-get remove paquete` | Elimina el paquete manteniendo los archivos de configuración. |
 | Limpiar | `sudo apt-get clean` | Limpia la caché de paquetes descargados por APT. |
 | Purgar | `sudo apt-get purge paquete` | Elimina el paquete y también sus archivos de configuración. |
+
+## Distribución y prueba
+
+* **Enlace de descarga del instalador:** [Descargar GymFit_setup.exe (Release v1.0.0)](https://github.com/JavierGN2007/GymFit/releases)
+
+### Aplicación encontrada en el buscador de Windows
+![GymFit Manager en buscador](capturas/buscador.png)
+
+### Ejecución de la aplicación tras la instalación
+![GymFit Manager arrancado](capturas/arranque.png)
+
+### Desinstalación de la aplicación
+![Desinstalación de GymFit Manager](capturas/eliminado.png)
